@@ -1,1 +1,1 @@
-export { DataProvider, useData } from './DataContext'
+export { DataProvider, useData, useSubscription } from './DataContext'
